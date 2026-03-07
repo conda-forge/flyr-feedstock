@@ -1,5 +1,5 @@
 {% set name = "flyr" %}
-{% set version = "4.0.0" %}
+{% set version = "5.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/flyr-{{ version }}.tar.gz
-  sha256: 01dbae05fe1e16dadb13480181520809124aa0424281492f836fd607311544c6
+  sha256: dadf211e854ea6e48c01816e6482b9930ee5cf1aaca7b4ee654b003dd5a0040d
 
 build:
   entry_points:
@@ -19,7 +19,7 @@ build:
 requirements:
   host:
     - setuptools
-    - python {{ python_min}}
+    - python {{ python_min }}
     - pip
   run:
     - python >={{ python_min }}
